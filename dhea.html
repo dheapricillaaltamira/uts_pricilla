@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Website Indomie</title>
+    <link rel="icon" href="LOGO.jpg">
+    <style>
+    body {margin:0;font-family:Arial, sans-serif; background:#fff8f0;}
+    header {background-size:cover;color:rgba(255, 255, 255, 0.03);padding:40px;text-align:center;}
+    nav {background:#d50000; padding:10px;}
+    nav ul {list-style:none;margin:0;padding:0;display:flex;}
+    nav ul li {position:relative;}
+    nav ul li a {color:white;padding:10px 15px;display:block;text-decoration:none;}
+    nav ul li:hover {background:#b00000;}
+    nav ul li ul {display:none;position:absolute;background:#d50000;list-style:none;padding:0;}
+    nav ul li:hover ul {display:block;}
+    .container {display:flex;}
+    .sidebar {width:25%;background:#ffe0b2;padding:15px;}
+    .content {width:75%;padding:15px;}
+    article {background:white;padding:10px;margin-bottom:15px;border-radius:5px;}
+    footer {background:#d50000;color:white;text-align:center;padding:10px;}
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Website Resmi Indomie</h1>
+    <p>Indomie Seleraku</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="dhea.html">Home</a></li>
+        <li><a href="#">About</a>
+            <ul>
+                <li><a href="about.html">Profil</a>Sejarah: Indomie pertama kali diluncurkan pada tahun 1972 oleh Sanmaru Food Manufacturing. Pada tahun 1984, merek ini bergabung ke dalam naungan Grup Salim melalui PT Indofood.
+Status Pasar 2025: Indomie adalah pemimpin pasar (market leader) mi instan di Indonesia dan telah diekspor ke lebih dari 100 negara, termasuk pasar utama di Australia, Amerika Serikat, hingga Afrika.
+Fasilitas Produksi: Memiliki lebih dari 20 fasilitas manufaktur di luar negeri (Malaysia, Timur Tengah, Afrika, dan Eropa Tenggara) serta 60 pabrik di seluruh wilayah strategis Indonesia.
+Ciri Khas: Dikenal dengan varian rasa nusantara yang autentik, kelezatan yang konsisten, dan harga yang terjangkau.</li>
+                <li><a href="visi.html">Visi & Misi</a>"Menjadi perusahaan yang dapat memenuhi kebutuhan pangan dengan produk bermutu, berkualitas, aman untuk dikonsumsi, dan menjadi pemimpin di industri makanan". Misi:
+Solusi Pangan: Memberikan solusi makanan dan minuman sehari-hari bagi konsumen segala usia di berbagai segmen pasar.
+Nilai Pemangku Kepentingan: Terus meningkatkan nilai bagi para pemangku kepentingan (stakeholders).
+Daya Saing Global: Menjadi perusahaan transnasional yang membawa nama Indonesia di industri makanan global.
+Kesejahteraan: Berkontribusi pada kesejahteraan masyarakat dan pelestarian lingkungan melalui praktik bisnis berkelanjutan. </li>
+            </ul>
+        </li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="registration.html">Registration</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+    <aside class="sidebar">
+        <h3>Info Tambahan</h3>
+        <p>🕒 Jam: <span id="jam"></span></p>
+        <iframe width="100%" height="150" src="https://www.youtube.com/embed/1jz6rjU7M8I"></iframe>
+    </aside>
+    
+    <main class="content">
+        <article>
+            <h2><a href="dhea.html">Indomie Goreng Favorit Dunia</a></h2>
+            <p>Indomie goreng menjadi mie instan terfavorit di berbagai negara...</p>
+            <a href="dhea.html">Read More</a>
+        </article>
+        
+        <article>
+            <h2><a href="dhea.html">Varian Rasa Indomie</a></h2>
+            <p>Indomie memiliki banyak varian rasa khas nusantara...</p>
+            <a href="dhea.html">Read More</a>
+        </article>
+        
+        <article>
+            <h2><a href="artikel3.html">Kegiatan & Event Indomie</a></h2>
+            <p>Indomie sering mengadakan event dan sponsorship...</p>
+            <a href="artikel3.html">Read More</a>
+        </article>
+    </main>
+</div>
+
+<footer>
+    <p>© 2025 Indomie | Design by Dhea</p>
+    <a href="https://www.indomie.com" style="color:white">Website Official</a>
+</footer>
+
+<script>
+    function updateJam(){
+        const now = new Date();
+        document.getElementById('jam').innerHTML = now.toLocaleTimeString();
+    }
+    setInterval(updateJam,1000);
+</script>
+    
+</body>
+</html>
